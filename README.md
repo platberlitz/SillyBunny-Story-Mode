@@ -1,3 +1,10 @@
+> [!CAUTION]
+> # DEPRECATED - Updates are now in [Neconyan](https://github.com/platberlitz/Neconyan)
+>
+> ### Story Mode is built into [Neconyan](https://github.com/platberlitz/Neconyan) now, and all future updates happen there.
+>
+> ### Since I no longer use vanilla SillyTavern, this standalone extension will no longer be maintained. Feel free to fork it if you want to keep it going for SillyTavern users.
+
 # SillyBunny Story Mode
 
 NovelAI-style co-writing inside SillyBunny: one continuous manuscript that the user and the model extend together, with tap-to-edit, retry and undo for continuations, selection rewrites, and a one-shot direction line.
